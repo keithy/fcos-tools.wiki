@@ -1,3 +1,6 @@
-```
-Test this
+```yaml
+Test:
+  - this
+  - or
+  - that
 ```
